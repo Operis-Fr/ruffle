@@ -38,6 +38,7 @@ describe("Exposed RufflePlayer methods/properties", () => {
             // PlayerElement
             "ruffle",
             // RufflePlayerElement
+            "adoptedCallback",
             "attributeChangedCallback",
             "connectedCallback",
             "constructor",
